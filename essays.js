@@ -624,6 +624,30 @@ window.ESSAYS = [
     "edition": ""
   },
   {
+    "title": "Agenda for the '90s",
+    "author": "William F. Buckley Jr.",
+    "date": "1990-02-19",
+    "theme": "culture",
+    "url": "https://www.nationalreview.com/magazine/february-19-1990?print=1",
+    "nr_url": "",
+    "nr_note": "",
+    "source": "nationalreview.com (print edition)",
+    "summary": "Buckley's cover essay setting out priorities for the coming decade. He recommends James Burnham's Congress and the American Tradition and warns against an executive branch grown too powerful.",
+    "edition": ""
+  },
+  {
+    "title": "Are There Episcopalians in Foxholes?",
+    "author": "Richard Brookhiser",
+    "date": "1991-07-29",
+    "theme": "culture",
+    "url": "https://www.nationalreview.com/magazine/july-29-1991/are-there-episcopalians-in-foxholes",
+    "nr_url": "https://www.nationalreview.com/magazine/july-29-1991/are-there-episcopalians-in-foxholes",
+    "nr_note": "",
+    "source": "nationalreview.com",
+    "summary": "Brookhiser attends an Easter sermon by Bishop John Shelby Spong and charts the Episcopal Church's collapse, from more than 3.25 million members in 1960 to under 2.5 million by 1989. He argues that a church built as a bridge between traditions, with “no content, only traffic,” proved unwilling to deny passage to the post-Christians.",
+    "edition": ""
+  },
+  {
     "title": "Should We Be Mad at De Klerk?",
     "author": "William F. Buckley Jr.",
     "date": "1991-08-26",
