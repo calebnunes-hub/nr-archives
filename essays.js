@@ -624,7 +624,7 @@ window.ESSAYS = [
     "edition": ""
   },
   {
-    "title": "Agenda for the '90s",
+    "title": "Agenda for the Nineties",
     "author": "William F. Buckley Jr.",
     "date": "1990-02-19",
     "theme": "culture",
@@ -632,7 +632,7 @@ window.ESSAYS = [
     "nr_url": "",
     "nr_note": "",
     "source": "nationalreview.com (print edition)",
-    "summary": "Buckley's cover essay setting out priorities for the coming decade. He recommends James Burnham's Congress and the American Tradition and warns against an executive branch grown too powerful.",
+    "summary": "Buckley's cover essay sets out conservatism's “order of battle” for the decade after the Cold War: missile defense against proliferation, skepticism of Wilsonian democracy-promotion, free trade over “protectionist heresy,” school choice and the return of Judaeo-Christianity to the public square. He warns that conservatives have developed “a dangerous attachment to executive supremacy” and urges them to revisit James Burnham's Congress and the American Tradition. He closes by proposing voluntary national service at a time when “high and illegal immigration” encourages “centrifugal forces in our culture.”",
     "edition": ""
   },
   {
