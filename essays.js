@@ -624,6 +624,18 @@ window.ESSAYS = [
     "edition": ""
   },
   {
+    "title": "Letter from the Editors of Chronicles",
+    "author": "The Editors of Chronicles",
+    "date": "1989-06-30",
+    "theme": "speech",
+    "url": "https://www.nationalreview.com/magazine/june-30-1989?print=1",
+    "nr_url": "",
+    "nr_note": "",
+    "source": "nationalreview.com (print edition, p. 7)",
+    "summary": "Writing to National Review, the editors of Chronicles respond to Richard John Neuhaus over the Rockford Institute's break with his Center on Religion and Society. Found on page 7 of the print edition.",
+    "edition": ""
+  },
+  {
     "title": "Agenda for the Nineties",
     "author": "William F. Buckley Jr.",
     "date": "1990-02-19",
