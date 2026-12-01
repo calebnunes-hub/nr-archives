@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Athwart History</title>
+<meta name="description" content="An unofficial timeline of National Review essays on civil rights, the national question, trade, foreign policy and culture, 1955 to today.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,800;0,900;1,400;1,700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&display=swap">
+<link rel="stylesheet" href="site.css">
+<style>
+  .controls {
+    position: sticky; top: 0; z-index: 3; background: var(--bg);
+    padding: 14px 0 10px; border-bottom: 1px solid var(--ink);
+  }
+  .controls-label { font-variant-caps: all-small-caps; letter-spacing: .14em; font-size: 14px; color: var(--muted); margin-bottom: 8px; }
+  .toggles { display: flex; flex-wrap: wrap; gap: 6px; }
+  .toggle {
+    display: inline-flex; align-items: center; gap: 8px;
+    border: 1.5px solid var(--c); border-radius: 2px; padding: 4px 11px 5px;
+    background: var(--c); color: var(--bg); cursor: pointer;
+    font: 600 15px var(--serif); font-variant-caps: all-small-caps; letter-spacing: .08em;
+    transition: background .12s, color .12s;
+  }
+  .toggle .n { font-variant-numeric: oldstyle-nums; opacity: .8; font-weight: 400; }
+  .toggle[aria-pressed="false"] { background: transparent; color: var(--c); }
+  .bar { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin-top: 10px; color: var(--muted); font-size: 14px; font-style: italic; }
+  .linkbtn { background: none; border: 0; padding: 0; color: var(--accent); cursor: pointer; font: 600 15px var(--serif); font-style: normal; font-variant-caps: all-small-caps; letter-spacing: .1em; }
+  .linkbtn:hover { text-decoration: underline; }
+
+  /* Timeline */
+  .timeline { position: relative; padding: 8px 0 48px; }
+  .timeline::before { content: ""; position: absolute; top: 0; bottom: 0; left: 74px; width: 1px; background: var(--ink); opacity: .45; }
+  .decade { position: relative; display: flex; align-items: center; gap: 14px; margin: 40px 0 14px; background: var(--bg); z-index: 1; }
+  .decade span { font: 900 2.4rem/1 var(--display); color: var(--ink); letter-spacing: -.01em; }
+  .decade span small { font: italic 400 1rem var(--display); color: var(--accent); margin-right: 8px; letter-spacing: 0; }
+  .decade::after { content: ""; flex: 1; border-top: 3px double var(--ink); }
+  .item { position: relative; display: grid; grid-template-columns: 60px 1fr; gap: 0 34px; padding: 9px 0; }
+  .date { text-align: right; padding-top: 2px; }
+  .date b { display: block; font: 800 1.15rem/1.1 var(--display); color: var(--ink); }
+  .date span { font-variant-caps: all-small-caps; letter-spacing: .08em; font-size: 14px; color: var(--muted); }
+  .dot { position: absolute; left: 70px; top: 17px; width: 9px; height: 9px; background: var(--c); transform: rotate(45deg); box-shadow: 0 0 0 3px var(--bg); }
+  .tag { font-variant-caps: all-small-caps; letter-spacing: .1em; font-size: 14px; font-weight: 600; color: var(--c); margin-left: 21px; }
+  .entry h3 { margin: 0; font: 700 1.28rem/1.25 var(--display); }
+  .entry h3 button { all: unset; cursor: pointer; display: flex; gap: 9px; align-items: baseline; width: 100%; padding: 2px 0; }
+  .entry h3 button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  .entry h3 button:hover .t { text-decoration: underline; text-decoration-color: var(--c); text-decoration-thickness: 2px; text-underline-offset: 4px; }
+  .chev { flex: none; font-size: 11px; color: var(--c); transition: transform .15s; transform: translateY(-2px); }
+  button[aria-expanded="true"] .chev { transform: translateY(-2px) rotate(90deg); }
+  .byline { font-variant-caps: all-small-caps; letter-spacing: .1em; font-size: 15px; color: var(--muted); margin: 2px 0 0 21px; }
+  .details {
+    position: relative; margin: 12px 0 10px 21px; padding: 18px 20px 16px; background: var(--paper);
+    border: 1px solid var(--rule); border-top: 3px solid var(--c);
+    box-shadow: 0 1px 0 var(--rule), 0 8px 18px -12px rgba(60, 40, 10, .35);
+  }
+  .details[hidden] { display: none; }
+  .details p { margin: 0 0 14px; }
+  dl { display: grid; grid-template-columns: max-content 1fr; gap: 3px 16px; margin: 0 0 14px; padding-top: 12px; border-top: 1px solid var(--rule); font-size: 15px; }
+  dt { font-variant-caps: all-small-caps; letter-spacing: .1em; color: var(--muted); }
+  dd { margin: 0; }
+  .read { font: 600 16px var(--serif); font-variant-caps: all-small-caps; letter-spacing: .1em; color: var(--c); text-decoration: none; }
+  .read:hover { text-decoration: underline; }
+  .via { font-size: 13px; font-style: italic; color: var(--muted); margin-left: 8px; }
+  .empty { color: var(--muted); font-style: italic; padding: 40px 0 40px 108px; }
+
+  @media (max-width: 560px) {
+    .timeline::before { left: 4px; }
+    .item { grid-template-columns: 1fr; padding-left: 24px; }
+    .date { text-align: left; padding: 0; }
+    .date b { display: inline; margin-right: 6px; font-size: 1rem; }
+    .dot { left: 0; top: 14px; }
+    .decade span { font-size: 2rem; }
+    .tag, .byline, .details { margin-left: 0; }
+    .empty { padding-left: 24px; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="mast">
+    <div class="mast-top"><span>An unofficial guide · Not affiliated with <i>National Review</i></span><span>1955–Present</span></div>
+    <div class="mast-rule"></div>
+    <h1 class="mast-title">Athwart History</h1>
+    <div class="mast-tag">Reclaiming the Right</div>
+    <div class="mast-credit">Assembled by Caleb Nunes and Dr. Nicholas Mosvick</div>
+    <nav class="pages"><a href="index.html" aria-current="page">Timeline</a><a href="reading.html">Mandatory Reading</a><a href="about.html">About</a></nav>
+  </header>
+
+  <div class="page-head">
+    <div class="kicker">The Timeline</div>
+    <p class="dek drop">Explore a timeline of key essays from <i>National Review</i>’s storied 70-year history. Compiled here are pieces that anticipated the overreach of federal civil rights law and the consequences of the Hart-Celler Immigration Act, along with more analysis from the brightest minds and founders of the post-war conservative movement.</p>
+  </div>
+
+  <div class="controls" role="region" aria-label="Filter by topic">
+    <div class="controls-label">Filter by topic</div>
+    <div class="toggles" id="toggles"></div>
+    <div class="bar">
+      <span id="count"></span>
+      <span><button class="linkbtn" id="expand" type="button">Expand all</button></span>
+    </div>
+  </div>
+
+  <main class="timeline" id="timeline" aria-live="polite"></main>
+
+  <footer>
+    <span class="fleuron" aria-hidden="true">❦</span>
+    <p>An independent collection, not affiliated with or endorsed by National Review. Links go to National Review's archive where available, otherwise to scanned back issues. Some may require a subscription.</p>
+    <p>Each summary describes what the piece argued, in brief.</p>
+  </footer>
+</div>
+
+<script src="essays.js"></script>
+<script>
+(function () {
+  const TOPICS = {
+    "civil-rights":   { label: "Civil Rights",        color: "var(--t-civil)" },
+    "immigration":    { label: "National Question",   color: "var(--t-nation)" },
+    "trade":          { label: "Trade & Economy",     color: "var(--t-trade)" },
+    "foreign-policy": { label: "Foreign Policy",      color: "var(--t-foreign)" },
+    "culture":        { label: "Tradition & Culture", color: "var(--t-culture)" },
+    "race":           { label: "Race & Society",     color: "var(--t-race)" },
+    "speech":         { label: "Speech & Censorship", color: "var(--t-speech)" }
+  };
+  const MONTHS = ["January","February","March","April","May","June","July","August","September","October","November","December"];
+  const essays = (window.ESSAYS || []).slice().sort((a, b) => String(a.date).localeCompare(String(b.date)));
+  const on = new Set(Object.keys(TOPICS).filter(k => essays.some(e => e.theme === k)));
+  const open = new Set();
+
+  const el = (tag, cls, text) => { const n = document.createElement(tag); if (cls) n.className = cls; if (text != null) n.textContent = text; return n; };
+  const year = e => String(e.date).slice(0, 4);
+  function longDate(d) {
+    const [y, m, day] = String(d).split("-");
+    if (day) return `${MONTHS[+m - 1]} ${+day}, ${y}`;
+    if (m) return `${MONTHS[+m - 1]} ${y}`;
+    return y;
+  }
+  function shortDate(d) {
+    const [, m, day] = String(d).split("-");
+    if (!m) return "";
+    return MONTHS[+m - 1].slice(0, 3) + (day ? " " + +day : "");
+  }
+
+  function renderToggles() {
+    const box = document.getElementById("toggles");
+    box.replaceChildren();
+    Object.entries(TOPICS).forEach(([k, t]) => {
+      const n = essays.filter(e => e.theme === k).length;
+      if (!n) return;
+      const b = el("button", "toggle");
+      b.type = "button";
+      b.style.setProperty("--c", t.color);
+      b.setAttribute("aria-pressed", on.has(k));
+      b.append(el("span", "sw"), el("span", null, t.label), el("span", "n", n));
+      b.addEventListener("click", () => { on.has(k) ? on.delete(k) : on.add(k); render(); });
+      box.append(b);
+    });
+  }
+
+  function renderTimeline() {
+    const shown = essays.filter(e => on.has(e.theme));
+    const tl = document.getElementById("timeline");
+    tl.replaceChildren();
+    document.getElementById("count").textContent = `${shown.length} of ${essays.length} pieces`;
+    document.getElementById("expand").textContent = shown.length && shown.every((e, i) => open.has(e)) ? "Collapse all" : "Expand all";
+    if (!shown.length) { tl.append(el("p", "empty", "Turn on a topic to see its pieces.")); return; }
+
+    let curDecade = null;
+    shown.forEach((e, i) => {
+      const t = TOPICS[e.theme] || { label: e.theme, color: "var(--muted)" };
+      const dec = Math.floor(+year(e) / 10) * 10;
+      if (dec !== curDecade) {
+        curDecade = dec;
+        const d = el("div", "decade"); const ds = el("span"); ds.append(el("small", null, "The"), document.createTextNode(dec + "s")); d.append(ds); tl.append(d);
+      }
+      const item = el("div", "item");
+      item.style.setProperty("--c", t.color);
+      const date = el("div", "date"); date.append(el("b", null, year(e)), el("span", null, shortDate(e.date)));
+      const entry = el("div", "entry");
+      const id = "d" + i;
+      const h = el("h3"); const btn = el("button");
+      btn.type = "button";
+      btn.setAttribute("aria-expanded", open.has(e));
+      btn.setAttribute("aria-controls", id);
+      btn.append(el("span", "chev", "▶"), el("span", "t", e.title));
+      h.append(btn);
+
+      const det = el("div", "details"); det.id = id; det.hidden = !open.has(e);
+      det.append(el("p", null, e.summary));
+      const dl = el("dl");
+      const add = (k, v) => { if (v) dl.append(el("dt", null, k), el("dd", null, v)); };
+      add("Author", e.author);
+      add("Edition", ["National Review", e.edition, longDate(e.date)].filter(Boolean).join(" · "));
+      add("Topic", t.label);
+      add("Note", e.nr_note);
+      det.append(dl);
+      const href = e.nr_url || e.url;
+      const a = el("a", "read", e.nr_url ? "Read at National Review →" : "Read the issue →");
+      a.href = href; a.target = "_blank"; a.rel = "noopener";
+      det.append(a);
+      if (!e.nr_url && e.source) det.append(el("span", "via", "via " + e.source));
+
+      btn.addEventListener("click", () => {
+        open.has(e) ? open.delete(e) : open.add(e);
+        btn.setAttribute("aria-expanded", open.has(e));
+        det.hidden = !open.has(e);
+      });
+      entry.append(el("div", "tag", t.label), h, el("div", "byline", e.author ? "By " + e.author : ""), det);
+      item.append(date, el("span", "dot"), entry);
+      tl.append(item);
+    });
+  }
+
+  document.getElementById("expand").addEventListener("click", () => {
+    const shown = essays.filter(e => on.has(e.theme));
+    const all = shown.every(e => open.has(e));
+    shown.forEach(e => all ? open.delete(e) : open.add(e));
+    renderTimeline();
+  });
+
+  function render() { renderToggles(); renderTimeline(); }
+  render();
+})();
+</script>
+</body>
+</html>

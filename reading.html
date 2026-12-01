@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mandatory Reading · Athwart History</title>
+<meta name="description" content="Key National Review essays from each topic, with the history of the magazine's turn after 1997.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,800;0,900;1,400;1,700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&display=swap">
+<link rel="stylesheet" href="site.css">
+<style>
+  section { padding: 44px 0 8px; }
+  section > h2 { display: flex; align-items: center; gap: 14px; margin: 0 0 18px; font: 900 clamp(1.6rem, 4.5vw, 2.1rem)/1.1 var(--display); }
+  section > h2::before { content: ""; width: 11px; height: 11px; background: var(--c); transform: rotate(45deg); flex: none; }
+  section > h2::after { content: ""; flex: 1; border-top: 3px double var(--ink); }
+  .cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 16px; }
+  .card {
+    display: flex; flex-direction: column; background: var(--paper); padding: 16px 18px 14px;
+    border: 1px solid var(--rule); border-top: 3px solid var(--c);
+    box-shadow: 0 8px 18px -14px rgba(60, 40, 10, .4);
+    transition: transform .15s, box-shadow .15s;
+  }
+  .card:hover { transform: translateY(-2px); box-shadow: 0 14px 22px -14px rgba(60, 40, 10, .5); }
+  .card .meta { font-variant-caps: all-small-caps; letter-spacing: .1em; font-size: 14.5px; color: var(--muted); margin-bottom: 6px; }
+  .card .meta b { color: var(--c); font-weight: 600; }
+  .card h3 { margin: 0 0 8px; font: 700 1.25rem/1.22 var(--display); }
+  .card h3 a { color: inherit; text-decoration: none; }
+  .card h3 a:hover { text-decoration: underline; text-decoration-color: var(--c); text-decoration-thickness: 2px; text-underline-offset: 4px; }
+  .card .why { margin: 0 0 10px; font-size: 16px; }
+  .card .read { margin-top: auto; font: 600 15.5px var(--serif); font-variant-caps: all-small-caps; letter-spacing: .1em; color: var(--c); text-decoration: none; }
+  .card .read:hover { text-decoration: underline; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="mast">
+    <div class="mast-top"><span>An unofficial guide · Not affiliated with <i>National Review</i></span><span>1955–Present</span></div>
+    <div class="mast-rule"></div>
+    <a class="mast-title" href="index.html">Athwart History</a>
+    <div class="mast-tag">Reclaiming the Right</div>
+    <div class="mast-credit">Assembled by Caleb Nunes and Dr. Nicholas Mosvick</div>
+    <nav class="pages"><a href="index.html">Timeline</a><a href="reading.html" aria-current="page">Mandatory Reading</a><a href="about.html">About</a></nav>
+  </header>
+
+  <div class="page-head">
+    <div class="kicker">The Essentials</div>
+    <h1>Mandatory Reading</h1>
+    <p class="dek">Included here are key pieces that illuminate how conservatives approached the most controversial issues of their day.</p>
+  </div>
+
+
+  <main id="sections"></main>
+
+  <footer>
+    <span class="fleuron" aria-hidden="true">❦</span>
+    <p>An independent collection, not affiliated with or endorsed by National Review. Links go to National Review's archive. Some require a subscription.</p>
+    <p>See the <a href="index.html">full timeline</a> for every piece in the collection.</p>
+  </footer>
+</div>
+
+<script src="essays.js"></script>
+<script>
+(function () {
+  const SECTIONS = [
+    { key: "civil-rights", label: "Civil Rights & the Law", color: "var(--t-civil)",
+      intro: "Between 1957 and 1961 the editors warned that federal and state anti-discrimination law would grow from protecting the vote into policing private association, hiring and housing, and that officials would make race-conscious choices of their own. Today's arguments over quotas, disparate impact and DEI are the fight they predicted.",
+      picks: [
+        ["Utopia and Civil Rights", "Warned that enforcing civil rights by federal injunction, without juries, would reach into every corner of social life."],
+        ["Everybody Loves Everybody", "Argued that freedom of association means the freedom to choose, years before public-accommodations law settled the question the other way."],
+        ["Ordeal by Logic", "Showed officials enforcing anti-discrimination law strictly on private employers while making race-conscious choices themselves: an early look at the preference debates."]
+      ] },
+    { key: "immigration", label: "The National Question", color: "var(--t-nation)",
+      intro: "From the 1965 Act to the amnesty fights of the 2000s, NR's restrictionists argued that immigration policy decides what kind of country America will be, and that the people should choose that, not drift into it.",
+      picks: [
+        ["More Immigration?", "Opposed Hart-Celler as it passed, defending a nation's right to choose its newcomers. The bill's sponsors promised it would not change the country's ethnic makeup."],
+        ["Time to Rethink Immigration?", "The cover story that brought immigration restriction back into mainstream conservatism. Brimelow expanded it into Alien Nation (1995)."],
+        ["Our Disappearing Common Culture", "Tied multiculturalism to demographic change, a connection that has become common on the Right today."],
+        ["Controlling Our Demographic Destiny", "Laid out the Census projections of a majority-minority America decades before they became a mainstream talking point, and argued they were a policy choice that could be reversed."],
+        ["Un-American Activities", "Turned the \"un-American\" charge back on immigration enthusiasts, asking whether wanting to end the America of 1965 amounts to treason."],
+        ["No Irish Need Apply", "Buckley pontificates what to do with migrant boats and praises Raspail’s <i>The Camp of the Saints</i>, eleven years before Europe's 2015 migrant crisis."],
+        ["Defeat This Monstrosity", "O'Sullivan's case against the 2006 Senate amnesty bill, which failed."]
+      ] },
+    { key: "trade", label: "Trade & Economic Nationalism", color: "var(--t-trade)",
+      intro: "At the height of the free-trade consensus, a few NR writers argued for tariffs, industrial strength and national economic interest. Much of the right now holds those positions.",
+      picks: [
+        ["Neomercantilism: Is There a Case for Tariffs", "A 1984 case for tariffs and national industrial strength."],
+        ["Free Trade Is No Free Lunch", "Argued that free trade has strategic and social costs that economists' models leave out."],
+        ["Fight the Dragon", "Oren Cass on confronting China's economic strategy, years before the bipartisan turn."]
+      ] },
+    { key: "foreign-policy", label: "Foreign Policy Realism", color: "var(--t-foreign)",
+      intro: "NR's founders were hawks, but the magazine also published skeptics of global crusades. Buckley's late columns on Iraq are the most striking.",
+      picks: [
+        ["The Bricker Amendment: Its Background and Meaning", "Burnham on keeping treaties and international bodies from overriding the Constitution."],
+        ["Democracy as Spinach", "Buckley's skepticism about exporting democracy by force."],
+        ["It Didn't Work", "Buckley, in early 2006, concluding that the Iraq project had failed."]
+      ] },
+    { key: "culture", label: "Tradition & Culture", color: "var(--t-culture)",
+      intro: "The magazine's founding moral seriousness: virtue before liberty, faith before fashion, and a deep suspicion of the cultural revolution.",
+      picks: [
+        ["Our Mission Statement", "The founding statement: \"stand athwart history, yelling Stop.\""],
+        ["Freedom or Virtue?", "Bozell's challenge to fusionism, arguing that the goal of a conservative society is virtue, not freedom."],
+        ["Empty Churches", "Kirk on the hollowing-out of religious life."],
+        ["Pensées: Notes for the Reactionary of Tomorrow", "Sobran's sprawling 1985 manifesto, published eight years before his dismissal."]
+      ] },
+    { key: "speech", label: "Speech & Censorship", color: "var(--t-speech)",
+      intro: "",
+      picks: [
+        ["Do We Want an “Open Society”?", "Kendall's case that the Constitution does not oblige a society to tolerate ideas that would destroy it."],
+        ["Inviting Communists to Speak at Colleges", "Buckley on why Yale had no duty to give Communists and Nazis a platform."],
+        ["Pornography, Community, Law", "A defense of Miller v. California and of local communities' right to set limits."],
+        ["How to Increase Liberty in America", "Bork's argument that restoring censorship would enlarge, not shrink, American liberty."]
+      ] },
+    { key: "race", label: "Race & Society", color: "var(--t-race)",
+      intro: "From its defense of Katanga and white-ruled Rhodesia in the 1960s and '70s to its 1990s writing on race and heredity, NR published work on race that it later disowned, and some of its authors were later pushed out of the mainstream right. They are listed here as a record of what the magazine printed.",
+      picks: [
+        ["The UN War in Katanga", "Van den Haag's on-the-spot case against the UN campaign to end Katanga's secession."],
+        ["How Not to Prevent Civil Disorders", "Van den Haag's rebuttal to the Kerner Commission's account of the 1967 riots."],
+        ["Last Act in Rhodesia", "Burnham on the West's abandonment of Rhodesia's internal settlement."],
+        ["The Bell Curve: A Symposium", "Fourteen contributors, for and against, responding to Herrnstein and Murray."],
+        ["He Flinched", "Brimelow's review of D'Souza's The End of Racism, including the dispute over the American Renaissance conference that preceded Sam Francis's firing from the Washington Times."],
+        ["Is Love Colorblind?", "Sailer on the sex imbalance in interracial marriage and \"human biodiversity.\""],
+        ["Academic Questions: The Mismeasures of Gould", "Rushton's attack on Stephen Jay Gould's The Mismeasure of Man."],
+        ["In Defense of Racial Profiling", "Derbyshire's 2001 cover essay against the bipartisan consensus on profiling."],
+        ["Onomastic Diversity", "Derbyshire on distinctively black names, multiculturalism and the \"affirmative-action deficit.\""],
+        ["Football and Fallacies", "Sowell's case that statistical disparities between groups are not proof of discrimination."]
+      ] }
+  ];
+  const MONTHS = ["Jan.","Feb.","Mar.","Apr.","May","June","July","Aug.","Sept.","Oct.","Nov.","Dec."];
+  const norm = s => String(s).normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase().replace(/[’‘']/g, "").replace(/[^a-z0-9]+/g, " ").trim();
+  const byTitle = new Map((window.ESSAYS || []).map(e => [norm(e.title), e]));
+  const el = (t, c, x) => { const n = document.createElement(t); if (c) n.className = c; if (x != null) n.textContent = x; return n; };
+  const fmt = d => { const [y, m, day] = String(d).split("-"); return day ? `${MONTHS[+m - 1]} ${+day}, ${y}` : m ? `${MONTHS[+m - 1]} ${y}` : y; };
+
+  const root = document.getElementById("sections");
+  SECTIONS.forEach(s => {
+    const sec = el("section"); sec.style.setProperty("--c", s.color);
+    sec.append(el("h2", null, s.label));
+    const cards = el("div", "cards");
+    s.picks.forEach(([title, why]) => {
+      const e = byTitle.get(norm(title)); if (!e) return;
+      const c = el("article", "card");
+      const m = el("div", "meta"); m.append(el("b", null, fmt(e.date)), document.createTextNode(" · " + e.author)); c.append(m);
+      const h = el("h3"); const a = el("a", null, e.title); a.href = e.nr_url || e.url; a.target = "_blank"; a.rel = "noopener"; h.append(a);
+      const r = el("a", "read", e.nr_url ? "Read at National Review →" : "Read the issue →"); r.href = a.href; r.target = "_blank"; r.rel = "noopener";
+      const w = el("p", "why"); w.innerHTML = why; c.append(h, w, r);
+      cards.append(c);
+    });
+    sec.append(cards); root.append(sec);
+  });
+})();
+</script>
+</body>
+</html>
