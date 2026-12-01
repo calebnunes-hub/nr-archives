@@ -624,15 +624,15 @@ window.ESSAYS = [
     "edition": ""
   },
   {
-    "title": "Letter from the Editors of Chronicles",
-    "author": "The Editors of Chronicles",
+    "title": "Whose Conservatism?",
+    "author": "Allan C. Carlson, Michael Y. Warder, John A. Howard and Thomas J. Fleming",
     "date": "1989-06-30",
     "theme": "speech",
     "url": "https://www.nationalreview.com/magazine/june-30-1989?print=1",
     "nr_url": "",
     "nr_note": "",
     "source": "nationalreview.com (print edition, p. 7)",
-    "summary": "Writing to National Review, the editors of Chronicles respond to Richard John Neuhaus over the Rockford Institute's break with his Center on Religion and Society. Found on page 7 of the print edition.",
+    "summary": "In a letter to the editor, the leaders of the Rockford Institute and Chronicles editor Thomas Fleming answer National Review's editorial (“Unpleasant Business,” June 16) faulting the Institute's break with Richard John Neuhaus. They defend closing his New York office and call his threatened allegations of anti-Semitism “intellectual extortion.” They also defend Chronicles' decision to publish pieces on Gore Vidal, recalling that NR's early years saw “spirited debates” and insisting that “the conservative mind is not closed.” On page 7 of the print edition.",
     "edition": ""
   },
   {
