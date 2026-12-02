@@ -144,6 +144,30 @@ window.ESSAYS = [
     "edition": ""
   },
   {
+    "title": "The Decline of Partisanship",
+    "author": "William F. Buckley Jr.",
+    "date": "1959-02-14",
+    "theme": "culture",
+    "url": "https://www.nationalreview.com/magazine/february-14-1959/the-decline-of-partisanship",
+    "nr_url": "https://www.nationalreview.com/magazine/february-14-1959/the-decline-of-partisanship",
+    "nr_note": "",
+    "source": "nationalreview.com",
+    "summary": "Buckley asks why college students are indifferent to politics and blames the prevailing relativism, which leaves them no moral principle on which to act. Liberal education, he argues, prizes method over ends: “Democracy has no eschatology,” and neither does academic freedom; both are “merely instruments.”",
+    "edition": ""
+  },
+  {
+    "title": "“Smear and Unsupported Charges”",
+    "author": "L. Brent Bozell Jr.",
+    "date": "1959-07-04",
+    "theme": "speech",
+    "url": "https://www.nationalreview.com/magazine/july-4-1959/smear-and-unsupported-charges",
+    "nr_url": "https://www.nationalreview.com/magazine/july-4-1959/smear-and-unsupported-charges",
+    "nr_note": "",
+    "source": "nationalreview.com",
+    "summary": "Writing after Senator McCarthy's death, Bozell argues that many of McCarthy's critics were moved by “compulsive, unreasoning hatreds.” He takes apart Richard Rovere's Senator Joe McCarthy and Rovere's claim that McCarthy drank himself to death.",
+    "edition": ""
+  },
+  {
     "title": "Everybody Loves Everybody",
     "author": "Editorial",
     "date": "1959-09-12",
@@ -321,6 +345,18 @@ window.ESSAYS = [
     "nr_note": "Opening item in that issue’s “The Week” section",
     "source": "nationalreview.com",
     "summary": "A short “The Week” item mocking Kennedy envoy Chester Bowles for calling apartheid in South Africa “the worst situation in the world today.”",
+    "edition": ""
+  },
+  {
+    "title": "Saving Our Children From God",
+    "author": "L. Brent Bozell Jr.",
+    "date": "1963-07-16",
+    "theme": "culture",
+    "url": "https://www.nationalreview.com/magazine/july-16-1963/saving-our-children-from-god",
+    "nr_url": "https://www.nationalreview.com/magazine/july-16-1963/saving-our-children-from-god",
+    "nr_note": "",
+    "source": "nationalreview.com",
+    "summary": "Bozell argues that the Supreme Court's school-prayer rulings, built on a new reading of the Establishment Clause, are driving public Christianity out of American life, and predicts the Court “will go farther still.” He calls on Congress and the states to confront the Court's claim to judicial supremacy.",
     "edition": ""
   },
   {
