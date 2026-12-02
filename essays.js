@@ -456,6 +456,18 @@ window.ESSAYS = [
     "edition": ""
   },
   {
+    "title": "The Old Debate",
+    "author": "William F. Buckley Jr.",
+    "date": "1970-09-22",
+    "theme": "foreign-policy",
+    "url": "https://www.nationalreview.com/magazine/september-22-1970/on-the-right-1970-09-22",
+    "nr_url": "https://www.nationalreview.com/magazine/september-22-1970/on-the-right-1970-09-22",
+    "nr_note": "The final section of Buckley's “On the Right” column for this issue.",
+    "source": "nationalreview.com",
+    "summary": "Prompted by the publication of Charles Lindbergh's wartime journals, Buckley revisits the fight over entering World War II. He notes that the old interventionist camp now doubts American intervention in Vietnam, while many who stood with Lindbergh became Cold War hawks. He weighs Lindbergh's view that the war's costs were a failure of Western statecraft and asks whether a major power has any moral responsibilities abroad. Found under the subheading “The Old Debate” in Buckley's “On the Right” column.",
+    "edition": ""
+  },
+  {
     "title": "Pornography, Community, Law",
     "author": "Gary North",
     "date": "1973-08-31",
