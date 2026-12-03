@@ -588,6 +588,18 @@ window.ESSAYS = [
     "edition": ""
   },
   {
+    "title": "The Jordan Question Revisited",
+    "author": "William F. Buckley Jr.",
+    "date": "1984-06-01",
+    "theme": "foreign-policy",
+    "url": "https://www.nationalreview.com/magazine/june-1-1984/on-the-right-1984-06-01",
+    "nr_url": "https://www.nationalreview.com/magazine/june-1-1984/on-the-right-1984-06-01",
+    "nr_note": "The first section of Buckley's “On the Right” column for this issue.",
+    "source": "nationalreview.com",
+    "summary": "Answering protest letters, including one from Harry V. Jaffa, over an earlier column that agreed with King Hussein's attack on U.S. tolerance of Israel's gradual annexation of the West Bank, Buckley stands by it. He argues that under Resolution 242 and the Camp David Accords Israel agreed to withdraw from the occupied territories and grant West Bank Arabs self-rule, and that the ruling party is instead \"colonizing\" the area. He grants Israel's security concerns, proposing a demilitarized West Bank, but warns that Israel risks its \"moral prestige.\" Found under the subheading “The Jordan Question Revisited” in Buckley's “On the Right” column.",
+    "edition": ""
+  },
+  {
     "title": "Can't Stigmas Be Useful?",
     "author": "William F. Buckley Jr.",
     "date": "1984-08-20",
