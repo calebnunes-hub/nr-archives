@@ -588,18 +588,6 @@ window.ESSAYS = [
     "edition": ""
   },
   {
-    "title": "Neomercantilism: Is There a Case for Tariffs",
-    "author": "William R. Hawkins",
-    "date": "1984-04-06",
-    "theme": "trade",
-    "url": "https://www.unz.com/print/NationalRev-1984apr06-00025/",
-    "nr_url": "https://www.nationalreview.com/magazine/april-6-1984/neomercantilism-is-there-a-case-for-tariffs",
-    "nr_note": "",
-    "source": "unz.com",
-    "summary": "A long essay (pp. 25-38) that considered and made the case for tariffs and a neomercantilist trade policy as an alternative to free-trade orthodoxy. (Unz's index spells the title 'Neomarcantilism'.)",
-    "edition": ""
-  },
-  {
     "title": "Can't Stigmas Be Useful?",
     "author": "William F. Buckley Jr.",
     "date": "1984-08-20",
@@ -645,30 +633,6 @@ window.ESSAYS = [
     "nr_note": "",
     "source": "nationalreview.com",
     "summary": "On Britain's role in the sanctions debate, Lejeune defends Margaret Thatcher's “lonely rearguard action” against punitive sanctions on South Africa and describes the gulf between English-speaking South Africans and the Afrikaner government.",
-    "edition": ""
-  },
-  {
-    "title": "Free Trade Is No Free Lunch",
-    "author": "William Hawkins",
-    "date": "1987-08-28",
-    "theme": "trade",
-    "url": "https://www.unz.com/print/NationalRev-1987aug28-00038/",
-    "nr_url": "https://www.nationalreview.com/magazine/august-28-1987/free-trade-is-no-free-lunch",
-    "nr_note": "",
-    "source": "unz.com",
-    "summary": "A short dissent from free-trade doctrine arguing that open trade carries real costs for American industry and the national interest.",
-    "edition": ""
-  },
-  {
-    "title": "James Burnham: 1905-1987",
-    "author": "Samuel T. Francis",
-    "date": "1987-09-11",
-    "theme": "trade",
-    "url": "https://www.unz.com/print/NationalRev-1987sep11-00038/",
-    "nr_url": "https://www.nationalreview.com/magazine/september-11-1987/james-burnham-1905-1987-introduction",
-    "nr_note": "",
-    "source": "unz.com",
-    "summary": "Francis's obituary appreciation of NR senior editor James Burnham, whose theory of the 'managerial revolution' (a new elite of managers and bureaucrats displacing owners) Francis later developed into his critique of managerial elites. It is included for the managerialism theme, not for trade policy as such.",
     "edition": ""
   },
   {
@@ -972,18 +936,6 @@ window.ESSAYS = [
     "edition": ""
   },
   {
-    "title": "Working-Class Act",
-    "author": "John O'Sullivan",
-    "date": "2000-10-23",
-    "theme": "trade",
-    "url": "https://www.unz.com/print/NationalRev-2000oct23-00020/",
-    "nr_url": "https://www.nationalreview.com/magazine/october-23-2000/working-class-act",
-    "nr_note": "",
-    "source": "unz.com",
-    "summary": "Subtitled 'Why Gore's new populism is selling'. It examined the appeal to working-class voters of Al Gore's 2000 economic populism. It is an analysis of the populist message more than an endorsement of it.",
-    "edition": ""
-  },
-  {
     "title": "In Defense of Racial Profiling",
     "author": "John Derbyshire",
     "date": "2001-02-19",
@@ -1212,18 +1164,6 @@ window.ESSAYS = [
     "edition": ""
   },
   {
-    "title": "Dangerous Disaffection",
-    "author": "Henry Olsen",
-    "date": "2011-06-28",
-    "theme": "trade",
-    "url": "https://www.nationalreview.com/2011/06/dangerous-disaffection-henry-olsen/",
-    "nr_url": "https://www.nationalreview.com/2011/06/dangerous-disaffection-henry-olsen/",
-    "nr_note": "",
-    "source": "nationalreview.com",
-    "summary": "Using the GOP's loss in New York's 26th district, it argued that Republicans needed to address the economic insecurities of blue-collar white voters, including their skepticism of free trade, or risk losing them.",
-    "edition": ""
-  },
-  {
     "title": "A Global Gay-Rights Crusade",
     "author": "Editorial",
     "date": "2011-12-10",
@@ -1293,18 +1233,6 @@ window.ESSAYS = [
     "nr_note": "",
     "source": "nationalreview.com",
     "summary": "Responding to Laverne Cox's Time cover, Williamson argues that sex is a biological fact and that society should not be required to treat transgender self-identification as superior to it. He calls the cultural shift a 'mass delusion'.",
-    "edition": ""
-  },
-  {
-    "title": "Fight the Dragon",
-    "author": "Oren Cass",
-    "date": "2014-06-23",
-    "theme": "trade",
-    "url": "https://www.nationalreview.com/2014/06/fight-dragon-oren-cass/",
-    "nr_url": "https://www.nationalreview.com/2014/06/fight-dragon-oren-cass/",
-    "nr_note": "",
-    "source": "nationalreview.com",
-    "summary": "Argued that the standard free-trade model is incomplete and that US-China trade is a prisoner's dilemma: China 'betrays' through market restrictions, subsidies, IP theft and currency manipulation. It called for credible trade sanctions in response. (NR ran a rebuttal, 'Fight Not the Dragon', by Ramesh Ponnuru and Michael Strain.)",
     "edition": ""
   },
   {
@@ -1404,18 +1332,6 @@ window.ESSAYS = [
     "edition": ""
   },
   {
-    "title": "Economic Nationalism Questions Orthodoxy Holding Private Sector Good, Government Bad",
-    "author": "Darren J. Beattie",
-    "date": "2017-06-09",
-    "theme": "trade",
-    "url": "https://www.nationalreview.com/2017/06/economic-nationalism-21st-century-free-market-ideology-cold-war-era-20th-century-individual-liberty/",
-    "nr_url": "https://www.nationalreview.com/2017/06/economic-nationalism-21st-century-free-market-ideology-cold-war-era-20th-century-individual-liberty/",
-    "nr_note": "",
-    "source": "nationalreview.com",
-    "summary": "Argued that Cold War-era free-market ideology should give way to an economic nationalism suited to the 21st-century economy. It criticized free-market critics of Trump-style economic nationalism for focusing on consumer prices over employment and wages.",
-    "edition": ""
-  },
-  {
     "title": "NATO's Expanding Liabilities",
     "author": "Michael Brendan Dougherty",
     "date": "2018-07-25",
@@ -1449,66 +1365,6 @@ window.ESSAYS = [
     "nr_note": "",
     "source": "nationalreview.com",
     "summary": "Dougherty, who describes himself as a longtime critic of the Iraq War and of later interventions, welcomes the Right's new skepticism about Middle East wars. He warns that America's idealist, democracy-promoting impulse is likely to return.",
-    "edition": ""
-  },
-  {
-    "title": "Rubio's Industrial Policy Is Far from Radical",
-    "author": "Fred Bauer",
-    "date": "2019-12-12",
-    "theme": "trade",
-    "url": "https://www.nationalreview.com/2019/12/rubios-industrial-policy-is-far-from-radical/",
-    "nr_url": "https://www.nationalreview.com/2019/12/rubios-industrial-policy-is-far-from-radical/",
-    "nr_note": "",
-    "source": "nationalreview.com",
-    "summary": "Defended Sen. Marco Rubio's call for a 'pro-American industrial policy' as within the American tradition. It argued that economic trends from 2001 to 2016 had weakened America's capacity to anchor the post-1945 geopolitical order.",
-    "edition": ""
-  },
-  {
-    "title": "Free Trade Isn't Free",
-    "author": "Michael Brendan Dougherty",
-    "date": "2021-11-24",
-    "theme": "trade",
-    "url": "https://www.nationalreview.com/corner/free-trade-isnt-free/",
-    "nr_url": "https://www.nationalreview.com/corner/free-trade-isnt-free/",
-    "nr_note": "",
-    "source": "nationalreview.com",
-    "summary": "A Corner post arguing that there is no such thing as free trade with communist China, and that the costs of economic integration with it fall on Americans.",
-    "edition": ""
-  },
-  {
-    "title": "The Conservative Confusion on Globalization",
-    "author": "Oren Cass",
-    "date": "2022-03-16",
-    "theme": "trade",
-    "url": "https://www.nationalreview.com/2022/03/the-conservative-confusion-on-globalization/",
-    "nr_url": "https://www.nationalreview.com/2022/03/the-conservative-confusion-on-globalization/",
-    "nr_note": "",
-    "source": "nationalreview.com",
-    "summary": "Argued that conservatives erred in embracing free trade and globalization after the Cold War. It said 'free-trade agreements' and normal trade relations with China imported foreign distortions into the American market rather than freeing it.",
-    "edition": ""
-  },
-  {
-    "title": "What Trump Gets Right about Trade (page title: 'Trade Policy: Trump's Protectionism Mistaken, Nationalist Instinct Sound')",
-    "author": "Henry Olsen",
-    "date": "2023-09-01",
-    "theme": "trade",
-    "url": "https://www.nationalreview.com/2023/09/what-trump-gets-right-about-trade/",
-    "nr_url": "https://www.nationalreview.com/2023/09/what-trump-gets-right-about-trade/",
-    "nr_note": "",
-    "source": "nationalreview.com",
-    "summary": "Argued that Trump's particular protectionist measures may be ill-advised but his nationalist instinct on trade is sound. It urged conservatives to 'outgrow their devotion to the free-trade faith' and design a pro-American trade policy.",
-    "edition": ""
-  },
-  {
-    "title": "The Real Case for Protectionism",
-    "author": "Michael Brendan Dougherty",
-    "date": "2025-08-12",
-    "theme": "trade",
-    "url": "https://www.nationalreview.com/2025/08/the-real-case-for-protectionism/",
-    "nr_url": "https://www.nationalreview.com/2025/08/the-real-case-for-protectionism/",
-    "nr_note": "",
-    "source": "nationalreview.com",
-    "summary": "A reply to colleague David Bahnsen's defense of free trade, arguing that international trade is a political and geopolitical question as well as an economic one, and making the case for protection on those grounds.",
     "edition": ""
   }
 ];
