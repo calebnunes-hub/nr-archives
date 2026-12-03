@@ -96,6 +96,18 @@ window.ESSAYS = [
     "edition": "Vol. 4, No. 9"
   },
   {
+    "title": "Letter from Spain: Yes, and Many Thanks—But Now the War Is Over",
+    "author": "William F. Buckley Jr.",
+    "date": "1957-10-26",
+    "theme": "foreign-policy",
+    "url": "https://www.nationalreview.com/magazine/october-26-1957/letter-from-spain",
+    "nr_url": "https://www.nationalreview.com/magazine/october-26-1957/letter-from-spain",
+    "nr_note": "",
+    "source": "nationalreview.com",
+    "summary": "Buckley calls Francisco Franco \"an authentic national hero\" who saved Spain in the 1930s from a regime \"so grotesque as to do violence to the Spanish soul,\" and defends his decision to stay on through the aftermath of the Civil War and World War II. But he warns that Franco's \"Great Vacillation\" over a successor is sapping the justification for his rule, and weighs the case for restoring the monarchy under Don Juan, with whom he had spoken in Portugal.",
+    "edition": ""
+  },
+  {
     "title": "[Untitled “The Week” note on New York's housing ordinance]",
     "author": "Editorial",
     "date": "1957-12-28",
@@ -588,6 +600,30 @@ window.ESSAYS = [
     "edition": ""
   },
   {
+    "title": "The Israeli Blues",
+    "author": "William F. Buckley Jr.",
+    "date": "1982-03-05",
+    "theme": "foreign-policy",
+    "url": "https://www.nationalreview.com/magazine/march-5-1982/on-the-right-1982-03-05",
+    "nr_url": "https://www.nationalreview.com/magazine/march-5-1982/on-the-right-1982-03-05",
+    "nr_note": "A section of Buckley's “On the Right” column for this issue, under the subheading “The Israeli Blues”.",
+    "source": "nationalreview.com",
+    "summary": "Drawing on the historian Alistair Horne, a longtime friend of Israel, Buckley warns that Menachem Begin seems to have no intention of offering the Palestinians a homeland and may annex the West Bank as he had the Golan Heights. He argues that Begin increasingly fits the mold of a Zionist driven by \"Biblical appetites\" rather than security, that Palestinians too are entitled to a home, and that Israel's support, \"one part geopolitical, and nine parts moral,\" is at risk. He proposes a neutralized settlement on the model of Austria in 1955.",
+    "edition": ""
+  },
+  {
+    "title": "Hussein's Acid Truths",
+    "author": "William F. Buckley Jr.",
+    "date": "1984-04-20",
+    "theme": "foreign-policy",
+    "url": "https://www.nationalreview.com/magazine/april-20-1984/on-the-right-1984-04-20",
+    "nr_url": "https://www.nationalreview.com/magazine/april-20-1984/on-the-right-1984-04-20",
+    "nr_note": "A section of Buckley's “On the Right” column for this issue, under the subheading “Hussein's Acid Truths”.",
+    "source": "nationalreview.com",
+    "summary": "Responding to King Hussein's charge that \"Israel is on our land\" and is there because of American aid, Buckley concludes that Hussein is largely right. He says the West Bank is not Israel's under Resolution 242 and Camp David, and that Israel could not pursue its \"colonization\" without U.S. support. He calls for the U.S. to formally guarantee Israel's survival and move its embassy to Jerusalem, but to make clear that the price of $2.5 billion in military aid is: \"Get out of the West Bank.\" Found under the subheading “Hussein's Acid Truths” in Buckley's “On the Right” column; the column that prompted “The Jordan Question Revisited.”",
+    "edition": ""
+  },
+  {
     "title": "The Jordan Question Revisited",
     "author": "William F. Buckley Jr.",
     "date": "1984-06-01",
@@ -648,6 +684,42 @@ window.ESSAYS = [
     "edition": ""
   },
   {
+    "title": "George Will Overboard",
+    "author": "William F. Buckley Jr.",
+    "date": "1987-02-27",
+    "theme": "foreign-policy",
+    "url": "https://www.nationalreview.com/magazine/february-27-1987/on-the-right-1987-02-27",
+    "nr_url": "https://www.nationalreview.com/magazine/february-27-1987/on-the-right-1987-02-27",
+    "nr_note": "A section of Buckley's “On the Right” column for this issue, under the subheading “George Will Overboard”.",
+    "source": "nationalreview.com",
+    "summary": "Buckley rebukes his friend George Will for attacking the Vatican's policy toward Israel and Cardinal O'Connor's remarks on the Holocaust. He argues that Will sees only \"Israel's\" position \"at all times, in all places,\" likens him at moments to Rabbi Kahane, and says progress in the Mideast cannot begin by \"siding with Israel on every single point.\" He defends the world's refusal to recognize Jerusalem as Israel's capital as grounded in the UN resolution that created Israel, not anti-Semitism.",
+    "edition": ""
+  },
+  {
+    "title": "Remembering Israel",
+    "author": "William F. Buckley Jr.",
+    "date": "1988-02-19",
+    "theme": "foreign-policy",
+    "url": "https://www.nationalreview.com/magazine/february-19-1988/on-the-right-1988-02-19",
+    "nr_url": "https://www.nationalreview.com/magazine/february-19-1988/on-the-right-1988-02-19",
+    "nr_note": "A section of Buckley's “On the Right” column for this issue, under the subheading “Remembering Israel”.",
+    "source": "nationalreview.com",
+    "summary": "Weeks into the first intifada, Buckley writes that Israel \"is right now engaged in colonizing the West Bank\" though Israelis are outnumbered there ten to one, with no plans to give Arabs equal rights. He takes up the demographic fear behind Kahane's call to expel the Arabs and proposes that Israel incorporate its Arab population as citizens while constitutionally entrenching the state's basic character. He urges a settlement that distinguishes Israel's security from its \"desire to expand to far Biblical reaches,\" and predicts that \"more of the same\" will cost Israel America's sympathy.",
+    "edition": ""
+  },
+  {
+    "title": "Elon on Israel",
+    "author": "William F. Buckley Jr.",
+    "date": "1988-05-27",
+    "theme": "foreign-policy",
+    "url": "https://www.nationalreview.com/magazine/may-27-1988/on-the-right-1988-05-27",
+    "nr_url": "https://www.nationalreview.com/magazine/may-27-1988/on-the-right-1988-05-27",
+    "nr_note": "A section of Buckley's “On the Right” column for this issue, under the subheading “Elon on Israel”.",
+    "source": "nationalreview.com",
+    "summary": "On Israel's fortieth anniversary, Buckley endorses the Israeli writer Amos Elon's warning on 60 Minutes that continued occupation leaves Israel two futures: another Lebanon if it annexes the territories, or another South Africa, \"with one law for citizens of one race, a second law for others.\" He agrees that America, as Israel's sponsor, should press for humane policies, and faults American Jews and politicians who treat loyalty to Israel as support for whatever its government does, mocking Al Gore's New York primary campaign.",
+    "edition": ""
+  },
+  {
     "title": "Whose Conservatism?",
     "author": "Allan C. Carlson, Michael Y. Warder, John A. Howard and Thomas J. Fleming",
     "date": "1989-06-30",
@@ -657,6 +729,18 @@ window.ESSAYS = [
     "nr_note": "",
     "source": "nationalreview.com (print edition, p. 7)",
     "summary": "In a letter to the editor, the leaders of the Rockford Institute and Chronicles editor Thomas Fleming answer National Review's editorial (“Unpleasant Business,” June 16) faulting the Institute's break with Richard John Neuhaus. They defend closing his New York office and call his threatened allegations of anti-Semitism “intellectual extortion.” They also defend Chronicles' decision to publish pieces on Gore Vidal, recalling that NR's early years saw “spirited debates” and insisting that “the conservative mind is not closed.” On page 7 of the print edition.",
+    "edition": ""
+  },
+  {
+    "title": "Viewing the Intifada Stitch by Stitch",
+    "author": "William F. Buckley Jr.",
+    "date": "1989-10-13",
+    "theme": "foreign-policy",
+    "url": "https://www.nationalreview.com/magazine/october-13-1989/on-the-right-1989-10-13",
+    "nr_url": "https://www.nationalreview.com/magazine/october-13-1989/on-the-right-1989-10-13",
+    "nr_note": "A section of Buckley's “On the Right” column for this issue, under the subheading “Viewing the Intifada Stitch by Stitch”.",
+    "source": "nationalreview.com",
+    "summary": "Reviewing \"Days of Rage,\" the PBS documentary on the intifada, Buckley finds it tedious but grants its point about Israeli brutality, saying collective punishment \"isn't civilized practice\" for a nation that claims Western standards. He writes that Israel's claim to purely defensive motives \"withers on the vine of Biblical irredentism,\" and that if it keeps the West Bank it must either abandon democracy or adopt \"a South African formula.\"",
     "edition": ""
   },
   {
