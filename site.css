@@ -103,3 +103,11 @@ footer a { color: var(--muted); }
   .mast-top { justify-content: center; font-size: 13px; }
   .pages a { padding: 8px 10px; font-size: 15px; }
 }
+
+/* Quotation inside a page intro */
+.dek + .dek { margin-top: 14px; }
+.dek-quote {
+  max-width: 60ch; margin: 16px 0 16px 0; padding: 4px 0 4px 20px;
+  border-left: 3px solid var(--accent);
+  font: italic 400 1.08rem/1.6 var(--display); color: var(--ink);
+}
