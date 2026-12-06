@@ -132,6 +132,18 @@ window.ESSAYS = [
     "edition": ""
   },
   {
+    "title": "A Conversation with Ezra Pound",
+    "author": "James Jackson Kilpatrick",
+    "date": "1958-05-24",
+    "theme": "culture",
+    "url": "https://www.nationalreview.com/magazine/may-24-1958/a-conversation-with-ezra-pound",
+    "nr_url": "https://www.nationalreview.com/magazine/may-24-1958/a-conversation-with-ezra-pound",
+    "nr_note": "",
+    "source": "nationalreview.com",
+    "summary": "Days after the Justice Department dropped its treason indictment and St. Elizabeth's Hospital released him as an outpatient, Pound drove to Richmond to talk with Kilpatrick for two hours. Kilpatrick declines to discuss \"serious politics\" with \"the last statesman of a lost cause,\" acknowledges Pound's anti-Semitism while calling him too obscure ever to be a rabble-rouser, and finds the aging poet eccentric, often baffling, but sane.",
+    "edition": ""
+  },
+  {
     "title": "A Lance Into Cotton Wool",
     "author": "Frank S. Meyer",
     "date": "1958-11-22",
