@@ -1080,18 +1080,6 @@ window.ESSAYS = [
     "edition": ""
   },
   {
-    "title": "Tearing Up the Country",
-    "author": "John O'Sullivan",
-    "date": "2004-02-09",
-    "theme": "immigration",
-    "url": "https://www.unz.com/print/NationalRev-2004feb09-00033/",
-    "nr_url": "",
-    "nr_note": "",
-    "source": "unz.com",
-    "summary": "Subtitled 'Legalizing the illegals will kill jobs and fray the social fabric'. It opposed President Bush's January 2004 proposal to legalize illegal immigrants through a temporary-worker program.",
-    "edition": ""
-  },
-  {
     "title": "Carnage in Kosovo",
     "author": "Nikolas K. Gvosdev",
     "date": "2004-03-22",
@@ -1149,18 +1137,6 @@ window.ESSAYS = [
     "nr_note": "",
     "source": "nationalreview.com (NRO)",
     "summary": "Kimball questions the premise of Bush's second inaugural, that American liberty depends on liberty spreading everywhere. He compares it to Fukuyama's 'end of history' and Wilsonian optimism, and warns that it commits the U.S. to a campaign 'against evil itself'.",
-    "edition": ""
-  },
-  {
-    "title": "Bush's Unwelcome Welcome Mat",
-    "author": "John O'Sullivan",
-    "date": "2005-01-31",
-    "theme": "immigration",
-    "url": "https://www.unz.com/print/NationalRev-2005jan31-00017/",
-    "nr_url": "",
-    "nr_note": "",
-    "source": "unz.com",
-    "summary": "Subtitled 'Divorced from reality on immigration'. It criticized the Bush administration's guest-worker and legalization approach.",
     "edition": ""
   },
   {
