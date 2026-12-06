@@ -856,10 +856,10 @@ window.ESSAYS = [
     "author": "John O'Sullivan",
     "date": "1994-02-21",
     "theme": "immigration",
-    "url": "https://www.unz.com/print/NationalRev-1994feb21-00036/",
-    "nr_url": "",
+    "url": "https://www.nationalreview.com/magazine/february-21-1994/nationhood-an-american-activity",
+    "nr_url": "https://www.nationalreview.com/magazine/february-21-1994/nationhood-an-american-activity",
     "nr_note": "",
-    "source": "unz.com",
+    "source": "nationalreview.com",
     "summary": "Part of NR's special issue 'Demystifying Multiculturalism'. It argued that American nationhood depends on a shared national culture and an active effort at assimilation, not on a purely abstract creed.",
     "edition": ""
   },
