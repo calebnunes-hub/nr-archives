@@ -1,4 +1,4 @@
-/* Shared styles for Athwart History: vintage magazine look. */
+/* Shared styles for Rediscovering the Right: vintage magazine look. */
 :root {
   --bg: #f2ead8;
   --paper: #fbf6ea;
@@ -65,7 +65,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
 .mast-rule { height: 6px; border-top: 3px solid var(--ink); border-bottom: 1px solid var(--ink); margin-top: 3px; }
 .mast-title {
   display: block; margin: 18px 0 2px; color: var(--ink); text-decoration: none;
-  font: 900 clamp(2.6rem, 10vw, 5.4rem)/0.95 var(--display); letter-spacing: -.01em;
+  font: 900 clamp(1.9rem, 10vw, 5.4rem)/0.95 var(--display); letter-spacing: -.01em;
   text-transform: uppercase;
 }
 .mast-title:hover { color: var(--ink); }
@@ -101,6 +101,7 @@ footer a { color: var(--muted); }
 
 @media (max-width: 560px) {
   .mast-top { justify-content: center; font-size: 13px; }
+  .mast-tag::before, .mast-tag::after { content: none; }
   .pages a { padding: 8px 10px; font-size: 15px; }
 }
 
