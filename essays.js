@@ -792,6 +792,42 @@ window.ESSAYS = [
     "edition": ""
   },
   {
+    "title": "The Week: A Tactical Vote for Buchanan",
+    "author": "Editorial",
+    "date": "1992-02-17",
+    "theme": "politics",
+    "url": "https://www.nationalreview.com/magazine/february-17-1992/the-week-1992-02-17",
+    "nr_url": "https://www.nationalreview.com/magazine/february-17-1992/the-week-1992-02-17",
+    "nr_note": "",
+    "source": "nationalreview.com (70 Year Magazine Archive)",
+    "summary": "An editorial note faults George Bush's State of the Union and tax increases and lists Pat Buchanan's flaws on trade, isolationism and rhetoric. It concludes that NR 'urges conservatives to cast a tactical vote for Buchanan in New Hampshire' to show Bush 'is no longer one of us.'",
+    "edition": ""
+  },
+  {
+    "title": "The Case for Buchanan",
+    "author": "Tom Bethell",
+    "date": "1992-03-02",
+    "theme": "politics",
+    "url": "https://www.nationalreview.com/magazine/march-2-1992/cover-story-1992-03-02",
+    "nr_url": "https://www.nationalreview.com/magazine/march-2-1992/cover-story-1992-03-02",
+    "nr_note": "",
+    "source": "nationalreview.com (70 Year Magazine Archive)",
+    "summary": "A cover story arguing that Buchanan is close to Reagan's heir and 'sure beats Bush.' Bethell says Buchanan deserves conservative support in his primary challenge and faults conservatives, NR included, for keeping their distance.",
+    "edition": ""
+  },
+  {
+    "title": "Mr. Buchanan and His Friends",
+    "author": "John O'Sullivan",
+    "date": "1992-03-16",
+    "theme": "politics",
+    "url": "https://www.nationalreview.com/magazine/march-16-1992/mr-buchanan-and-his-friends",
+    "nr_url": "https://www.nationalreview.com/magazine/march-16-1992/mr-buchanan-and-his-friends",
+    "nr_note": "",
+    "source": "nationalreview.com (70 Year Magazine Archive)",
+    "summary": "NR's editor weighs four options for conservative leaders after Buchanan's New Hampshire showing. He prefers to 'support Mr. Buchanan until a millisecond before he himself decides to support Mr. Bush,' to keep the movement united and make Buchanan a respectable conservative leader.",
+    "edition": ""
+  },
+  {
     "title": "Our Disappearing Common Culture",
     "author": "Lawrence Auster",
     "date": "1992-04-27",
