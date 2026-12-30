@@ -14,6 +14,7 @@
   --t-race: #3a4651;
   --t-speech: #1b6262;
   --t-politics: #8a3a5c;
+  --t-misc: #6b5a3e;
   --grain: .35;
   --serif: "Source Serif 4", Georgia, serif;
   --display: "Playfair Display", "Source Serif 4", Georgia, serif;
@@ -34,6 +35,7 @@
     --t-race: #a9b8c4;
     --t-speech: #76c4be;
     --t-politics: #e294b5;
+    --t-misc: #c9b48f;
     --grain: .12;
   }
 }

@@ -171,7 +171,7 @@ window.ESSAYS = [
     "title": "The Decline of Partisanship",
     "author": "William F. Buckley Jr.",
     "date": "1959-02-14",
-    "theme": "culture",
+    "theme": "misc",
     "url": "https://www.nationalreview.com/magazine/february-14-1959/the-decline-of-partisanship",
     "nr_url": "https://www.nationalreview.com/magazine/february-14-1959/the-decline-of-partisanship",
     "nr_note": "",
